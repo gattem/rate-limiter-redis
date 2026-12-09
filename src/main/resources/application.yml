@@ -1,0 +1,9 @@
+spring:
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: 6379
+ratelimit:
+  backend: ${RATELIMIT_BACKEND:redis}
+  capacity: 10
+  refill-per-second: 2
